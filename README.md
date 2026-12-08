@@ -49,6 +49,6 @@ Get Guidance for IGNOU Admission
 
 Choosing the right programme is an important step towards achieving your academic and career goals. Students should carefully review course eligibility, programme duration, fee structure and admission requirements before submitting an application.
 
-Visit https://ignouadmission.edukyu.com/ to explore IGNOU programmes and get guidance related to courses, eligibility, fees and the admission process.
+Explore <a href=https://ignouadmission.edukyu.com/>IGNOU Admission </a> details, including undergraduate, postgraduate, diploma and certificate courses, eligibility criteria, fees, application process, admission deadlines and study options. Get expert guidance to make informed decisions about your IGNOU admission.
 
-*Disclaimer: Edukyu is an independent education guidance platform and is not the official website of IGNOU. Applicants should verify admission notifications, eligibility and fees through the official IGNOU website before applying.*
+Disclaimer: Edukyu is an independent education guidance platform and is not the official website of IGNOU. Applicants should verify admission notifications, eligibility and fees through the official IGNOU website before applying.
